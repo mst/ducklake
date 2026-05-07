@@ -12,7 +12,6 @@ services:
       interval: 2s
       timeout: 3s
       retries: 10
-      start_period: 5s
 
   localstack:
     image: localstack/localstack:3.8.1
@@ -21,5 +20,3 @@ services:
     environment:
       SERVICES: s3
       DEFAULT_REGION: eu-west-1
-    volumes:
-      - ./init-localstack.sh:/etc/localstack/init/ready.d/init-localstack.sh
