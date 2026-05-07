@@ -183,7 +183,7 @@ def main() -> int:
     p.add_argument("--pg-user", default="ducklake")
     p.add_argument("--pg-password", default="ducklake")
     p.add_argument("--pg-dbname", default="ducklake_test")
-    p.add_argument("--schema", default="account_1")
+    p.add_argument("--schema", default="fault_test")
     p.add_argument("--kill-after-inserts", type=int, default=3,
                    help="N+1 where N = committed tables before the doomed INSERT")
     p.add_argument("--srv-delay-s", type=float, default=0.05,
